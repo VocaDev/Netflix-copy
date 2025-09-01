@@ -1,0 +1,97 @@
+/* Home container */
+.home {
+  padding: 2rem 1rem;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #121212; /* dark background */
+  min-height: 100vh;
+}
+
+/* Search form */
+.search-form {
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  display: flex;
+  gap: 1rem;
+  padding: 0 1rem;
+  box-sizing: border-box;
+}
+
+.search-input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: none;
+  border-radius: 4px;
+  background-color: #333;
+  color: white;
+  font-size: 1rem;
+}
+
+.search-input:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #666;
+}
+
+.search-button {
+  padding: 0.75rem 1.5rem;
+  background-color: #e50914;
+  color: white;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: background-color 0.2s, transform 0.2s;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.search-button:hover {
+  background-color: #f40612;
+  transform: scale(1.05);
+}
+
+/* Movies grid */
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* keep cards ~300px */
+  gap: 1.5rem; /* space between cards */
+  padding: 2rem 1rem; /* small side padding */
+  width: 100%;
+  margin: 0; /* remove centering max-width */
+  box-sizing: border-box;
+}
+
+
+/* Loading text */
+.loading-text {
+  text-align: center;
+  color: #aaa;
+  font-size: 1.2rem;
+  margin: 2rem 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .movies-grid {
+    gap: 1rem;
+    padding: 1.5rem 1rem;
+  }
+}
+
+@media (max-width: 639px) {
+  .home {
+    padding: 1rem 0;
+  }
+
+  .search-form {
+    margin-bottom: 1rem;
+    flex-direction: column;
+  }
+
+  .search-button {
+    width: 100%;
+  }
+
+  .movies-grid {
+    gap: 1rem;
+    padding: 1rem;
+  }
+}
